@@ -1,0 +1,17 @@
+/* FlipNumber 数字翻板容器样式 */
+
+.flip-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 40px;
+  min-width: 720px; /* 固定最小宽度：6位数字 * 100px + 5个间距 * 16px + 内边距 */
+  min-height: 180px; /* 固定最小高度：数字高度120px + 内边距 */
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}

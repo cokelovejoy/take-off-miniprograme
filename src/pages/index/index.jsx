@@ -37,7 +37,7 @@ export default function Index () {
 
         <View className='button-group'>
           <Button className='btn btn-primary' onClick={handleTakeOff}>
-            <Text className='btn-text'>🚀 现在起飞</Text>
+            <Text className='btn-text'>🚀 飞不飞</Text>
           </Button>
 
           <Button className='btn btn-secondary' onClick={handleViewCount}>
